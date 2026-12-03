@@ -1,2 +1,2 @@
 # major-issues
-Used to track majoy support issues that have escalated
+Used to track major support issues that have escalated
